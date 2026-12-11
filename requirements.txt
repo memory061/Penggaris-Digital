@@ -1,0 +1,4 @@
+streamlit>=1.50
+opencv-python-headless==4.14.0.94
+numpy
+pandas
